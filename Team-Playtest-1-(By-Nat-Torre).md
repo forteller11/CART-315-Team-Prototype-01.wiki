@@ -1,0 +1,31 @@
+# Team Playtest 1
+### DESIGN QUESTION + MAIN IDEA: 
+“How do we combine so many different mechanics into a single package that looks like it goes together, both functionally and thematically?”
+
+We came up with our approach to this prototype almost immediately. We thought the best way to combine our three mechanics was to create a magic vaccum player character who could use sucking functionality to move themselves around the game world or suck in items that would give special effects if they were combined in a specific way. Additionally, the sucker could become a blower if need be and provide an alternate way of propelling oneself around the room. We tried to make our mechanics look like they were put together in a way that seemed natural, hence the effort to create a player character that would sensibly be able to do all of these things. Also, because there was a lot of mechanics, finding a way to make sure they don’t come off as overwhelming to the player seemed like an important thing to strive for.
+Based on the results of my individual prototype, I determined that I should focus on doing the following:
+Make the UI more intuitive so it communicates information to the player better. Ideally, everything that happens should be clear right off the bat
+Allow the player to view the controls at any time so they don’t get confused about the scope of their abilities
+Come up with a more intuitive control scheme for the combination mechanic and controlling the UI elements
+Try using images instead of just text this time, as people tend to parse images faster. However, it is worth considering when text is vital to a particular situation. Also consider incorporating other elements to create greater contrast.
+
+An important change was made during the creation of the prototype. I had intended to implement a very similar method of combining items as the previous prototype (where you had to move the highlight over the items you wanted in the UI by pressing buttons and then press a different button to combine them). I had changed the control scheme for that purpose – deciding upon [Ctrl] to change the position of the highlight and [Tab]/[Enter] to combine them. But then Charly came up with the idea to have the items combine automatically as soon as they were sucked in, and to have that combination be overwritten as soon as two new items were sucked. I felt that this was a way more intuitive approach, so I got rid of the manual combination controls entirely. The player already has to use both hands on the keyboard/gamepad to control the vaccum and I thought that having to relinquish control of it in order to do something else would end up being annoying and obstructive. The combination mechanic should come off as an interesting element of the gameplay, not an annoying obstacle. If it feels obstructive and frustrating, it necessarily becomes unintuitive.
+
+### SURVEY: 
+* Do you like that the items you suck up combine automatically or would you rather have the ability to combine them manually after they are sucked so you could have maximum control over the combinations you make (and so that you don’t have to suck them up again)? 
+* Do you feel like you really need to use both hands at all times to control the vaccum? 
+* Does it feel like too much text is being thrown at you?
+* What do you think about the current control scheme? Does it feel awkward to control? If it does, which part do you feel is the most odd? Where do you think it controls the best?
+* Do you feel as though having the color of the text change helps you register that your ability has changed or does it feel like overkill? What about the images?
+* How do the physics feel/look?
+
+### NOTES FROM PLAYTESTING: 
+* Even with all of the attempts to make things intuitive and to have it all control well, a lot of people had trouble registering all of the information on screen for the simple reason that the vaccum controlling mechanic necessitated the player's whole attention. This meant that very few people really even realized that items were being combined together or that there was text on screen telling them what was happening/how to control the game. Some of the feedback I got suggested that this might've been avoided had the UI elements been more animated, or if they had been placed closer to the vaccum, since it is the focal point of the game. Because of how absorbed the player's attention is already, it's good that we did not implement manual combinations of items.
+* People seemed weirded out by the gameplay but at the same time intrigued by it. A few said it was difficult to control the vaccum but not really frustrating. A few _did_ say it was frustrating to control - the main points of contention seem to be A) the rotation of the tube, which seemed to rotate too drastically at times, B) the physics when the vaccum ended up on top of the cord, and C) the controls sometimes seeming like they're propelling you in arbitrary directions. The general reception to the vaccum control was generally positive while people seemed indifferent at best to all of the item combinations and UI elements.
+* Most did not get that you had to use the sucker on the walls/floors to get around. Everyone that figured it out did so only through trial and error. 
+* Someone said that the vaccum mechanic came off as comical, and suggested that we could build upon this by incorporating more humor. The same person ended up stretching the vaccum tube to its limit, which caused some jittering. They asked if it was possible to break the tube at that point.
+
+### TEAM DISCUSSION:
+* We noted all of the main problems and decided we should try to avoid information overload in the next prototype
+* We all noted that our playtesters did not figure out easily that they had to use the sucker on the walls. It did not feel intuitive, basically.
+* We noted that certain elements, such as the wheels on the vaccum, probably guided the player to erroneous conclusions about how to move the vaccum around. Adding the ability to move the vaccum itself around and not just the tube may be a good idea in this case.
